@@ -1,0 +1,60 @@
+[
+   {
+      "id":"fb1f0f0b31562030",
+      "name":"Dracaena trifasciata",
+      "probability":0.5812,
+      "similar_images":[
+         {
+            "id":"bef8ffeabdccd83888e7443f7634964cc4969d81",
+            "url":"https://plant-id.ams3.cdn.digitaloceanspaces.com/similar_images/5/bef/8ffeabdccd83888e7443f7634964cc4969d81.jpeg",
+            "license_name":"CC BY-NC-SA 4.0",
+            "license_url":"https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "citation":"FlowerChecker s.r.o.",
+            "similarity":0.73,
+            "url_small":"https://plant-id.ams3.cdn.digitaloceanspaces.com/similar_images/5/bef/8ffeabdccd83888e7443f7634964cc4969d81.small.jpeg"
+         },
+         {
+            "id":"e4fb12c0f4bc9a3d354ce42a2b437225472f037d",
+            "url":"https://plant-id.ams3.cdn.digitaloceanspaces.com/similar_images/5/e4f/b12c0f4bc9a3d354ce42a2b437225472f037d.jpeg",
+            "license_name":"CC BY-NC-SA 4.0",
+            "license_url":"https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "citation":"FlowerChecker s.r.o.",
+            "similarity":0.681,
+            "url_small":"https://plant-id.ams3.cdn.digitaloceanspaces.com/similar_images/5/e4f/b12c0f4bc9a3d354ce42a2b437225472f037d.small.jpeg"
+         }
+      ],
+      "details":{
+         "language":"en",
+         "entity_id":"fb1f0f0b31562030"
+      }
+   },
+   {
+      "id":"4ba05f1050481731",
+      "name":"Aloe vera",
+      "probability":0.1398,
+      "similar_images":[
+         {
+            "id":"920aa8726e898f7b6a5e0426536d262a54df8933",
+            "url":"https://plant-id.ams3.cdn.digitaloceanspaces.com/similar_images/5/920/aa8726e898f7b6a5e0426536d262a54df8933.jpeg",
+            "license_name":"CC BY-NC-SA 4.0",
+            "license_url":"https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "citation":"FlowerChecker s.r.o.",
+            "similarity":0.697,
+            "url_small":"https://plant-id.ams3.cdn.digitaloceanspaces.com/similar_images/5/920/aa8726e898f7b6a5e0426536d262a54df8933.small.jpeg"
+         },
+         {
+            "id":"51b590b2d5d9d03c91a3206bb2432742a3c88878",
+            "url":"https://plant-id.ams3.cdn.digitaloceanspaces.com/similar_images/5/51b/590b2d5d9d03c91a3206bb2432742a3c88878.jpeg",
+            "license_name":"CC BY-NC-SA 4.0",
+            "license_url":"https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "citation":"FlowerChecker s.r.o.",
+            "similarity":0.655,
+            "url_small":"https://plant-id.ams3.cdn.digitaloceanspaces.com/similar_images/5/51b/590b2d5d9d03c91a3206bb2432742a3c88878.small.jpeg"
+         }
+      ],
+      "details":{
+         "language":"en",
+         "entity_id":"4ba05f1050481731"
+      }
+   }
+]
